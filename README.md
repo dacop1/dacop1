@@ -33,7 +33,7 @@ My favorite game development project.
 |---|---|
 | 🛒 [Electrosuministros Copete](https://github.com/dacop1/AplicacionesHibridas/tree/main/electrosuministroscopete) | E-commerce project |
 | ⛏️ [Minecraft Project](https://github.com/dacop1/Proyecto_dwec_Minecraft) | Collaborative project with classmates |
-| 🎨 [Web Design – Fase 8](https://github.com/dacop1/Proyecto-dise-o-web/tree/main/Fase8) | Web design project |
+| 🎨 [Web Design – Fase 8](https://github.com/dacop1/Proyecto-dise-o-web/tree/main/) | Web design project |
 | 📚 [Proyecto Intermodular](https://github.com/dacop1/Proyecto_intermodular) | Academic development project |
 
 ---
