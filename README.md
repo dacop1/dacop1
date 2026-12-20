@@ -19,7 +19,7 @@ A personal project that reflects my interests, thoughts and the way I see the wo
 </a>
 
 ### 🎮 Five Nights at Pino's
-My favorite game development project. Inspired by the Five Nights at Freddy's universe.
+My favorite game development project.
 
 <a href="https://github.com/dacop1/Five-Nights-at-Pino-s">
   <img src="https://img.shields.io/badge/👾_Explore_Project-181717?style=for-the-badge&logo=github" />
