@@ -14,7 +14,7 @@
 ### 📰 COPERMES
 A personal project that reflects my interests, thoughts and the way I see the world.
 
-<a href="https://dacop1.github.io/News-Views-by-Copete/index.html">
+<a href="https://dacop1.github.io/COPERMES/index.html">
   <img src="https://img.shields.io/badge/🌐_Explore_News_&_Views-00AEEF?style=for-the-badge" />
 </a>
 
