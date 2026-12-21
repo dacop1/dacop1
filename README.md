@@ -11,7 +11,7 @@
 
 ## 🚀 What I'm working on
 
-### 📰 News & Views by Copete
+### 📰 COPERMES
 A personal project that reflects my interests, thoughts and the way I see the world.
 
 <a href="https://dacop1.github.io/News-Views-by-Copete/index.html">
